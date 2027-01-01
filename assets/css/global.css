@@ -2795,6 +2795,10 @@ html.method-modal-active .modal-backdrop {
 }
 .method-fluid-video-preview {
   position: relative;
+  display: block;
+}
+.method-fluid-video-preview[hidden] {
+  display: none;
 }
 .method-fluid-video-preview .method-invoke-target {
   position: absolute;
@@ -2814,6 +2818,8 @@ html.method-modal-active .modal-backdrop {
   z-index: 3;
   -webkit-transition: 0.14s ease-in-out color;
   transition: 0.14s ease-in-out color;
+  width: 100%;
+  height: 100%;
 }
 .method-fluid-video-preview .method-invoke-target svg {
   width: 120px;

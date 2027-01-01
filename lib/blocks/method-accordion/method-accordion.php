@@ -75,7 +75,7 @@ function render_method_accordion_item_block( $block_attributes, $content, $block
 
     $headline = method_check_array_key( $block_attributes, 'headline' ) ? $block_attributes['headline'] : 'Accordion Item';
     return '
-        <' . $hTag . ' class="accordion-header"><button class="accordion-button' . ( $open ? '' : ' collapsed' ) . '" type="button" aria-expanded="' . ( $open ? 'true' : 'false' ) . '" aria-controls="' . esc_attr( $collapseId ) . '" data-bs-toggle="collapse" data-bs-target="#' . esc_attr( $collapseId ) . '">' . $headline . '</button></' . $hTag . '>
+        <' . $hTag . ' class="accordion-header"><button class="accordion-button' . ( $open ? '' : ' collapsed' ) . '" type="button" aria-expanded="' . ( $open ? 'true' : 'false' ) . '" aria-controls="' . esc_attr( $collapseId ) . '" data-bs-toggle="collapse" data-bs-target="#' . esc_attr( $collapseId ) . '"><span class="accordion-button-headline">' . $headline . '</span></button></' . $hTag . '>
         <div ' . get_block_wrapper_attributes( ['class' => 'accordion-item' ] ) . '>
             ' . $content . '
         </div>
